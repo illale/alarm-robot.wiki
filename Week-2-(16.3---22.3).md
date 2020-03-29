@@ -1,1 +1,1 @@
--empty
+We drafted several scetches for our project
