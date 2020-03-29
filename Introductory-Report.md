@@ -28,3 +28,4 @@ We had many ideas, but in the end we decided to make an sort of tank robot. It h
 * Small LCD Display, which can at least show clock numbers
 
 ![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_225156.jpg)
+![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_225144.jpg)
