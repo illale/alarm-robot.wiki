@@ -2,7 +2,7 @@
 
 ## **Short Description:**
 
-Our team is working on the example project, which is the alarm robot. Currently the idea is to make an 3 robot, which has turret on the top of it. The robot uses two 9V DC motors to turn and move forward, and the turret can rotate. 
+Our team is working on the example project, which is the alarm robot. Currently the idea is to make an 4 wheeled robot, which has turret on the top of it. The robot uses two 9V DC motors to turn and move forward, and the turret can rotate. 
 
 ## **How we arrived at our Design:**
 
@@ -10,7 +10,7 @@ We started with thinking of ideas for our project. We came up with many ideas, b
 
 ## **Other Options:**
 
-We had many ideas, but in the end we decided to make an sort of tank robot. It has three wheels, and turret which can turn about 180 degrees. Other ideas were RC Car, Self-watering plant and Robot Vacuum Cleaner
+We had many ideas, but in the end we decided to make an sort of tank robot. It has three wheels, and turret which can turn about 180 degrees. Other ideas were RC Car, Self-watering plant and Robot Vacuum Cleaner. Also regarding the example project, one other idea thrown out was 3 wheeled turret robot, which was somewhat different design.
 
 ## **Bill of materials:**
 
