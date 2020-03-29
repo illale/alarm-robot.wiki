@@ -1,1 +1,1 @@
-Welcome to the alarm-robot wiki!
+Welcome to the alarm-robot blog!
