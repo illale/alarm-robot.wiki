@@ -1,4 +1,3 @@
-![](https://drive.google.com/open?id=1FH7tw9p8A8q69DyS7mAaUGATIOefoj1x)
 # **Introductory Report**
 
 ## **Short Description:**
@@ -28,4 +27,4 @@ We had many ideas, but in the end we decided to make an sort of tank robot. It h
 * 9V Battery Adapter
 * Small LCD Display, which can at least show clock numbers
 
-
+![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_225156.jpg)
