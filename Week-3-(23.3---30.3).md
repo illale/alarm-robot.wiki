@@ -11,3 +11,9 @@ The code snippet could have been made more extensive, meaning that it could have
 
 ## Errors
 None, yet.
+
+## Pictures
+
+![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_164637.jpg)
+![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_164643.jpg)
+![](https://github.com/illale/alarm-robot/blob/master/IMG_20200329_164647.jpg)
